@@ -53,8 +53,10 @@ const Create = () => {
   };
 
   const handleCancel = () => {
-    setCancel(true); 
-    navigate("/dashboard"); 
+    setCancel(true);
+    if (cancel) {
+      navigate("/dashboard");
+    }
   };
 
   return (
